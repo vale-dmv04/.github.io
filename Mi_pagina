@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Portafolio de Diana</title>
+</head>
+<body>
+  <h1>Hola, soy Diana 👩‍💻</h1>
+  <p>Estudiante de Ingeniería en Inteligencia Artificial. Me gustan los retos y aprender de todo un poco.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Python, C, Java (básico), HTML</li>
+    <li>Bases de datos</li>
+    <li>Machine Learning y Redes Neuronales</li>
+    <li>Desarrollo web</li>
+  </ul>
+
+  <h2>Mis Proyectos</h2>
+  <p>Puedes verlos en mi <a href="https://github.com/tuusuario" target="_blank">GitHub</a>.</p>
+</body>
+</html>
